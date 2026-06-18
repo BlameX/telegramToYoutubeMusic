@@ -1,0 +1,8 @@
+songs.db
+*.session
+youtube_token.json
+client_secret.json
+.env
+__pycache__/
+venv/
+app.log
